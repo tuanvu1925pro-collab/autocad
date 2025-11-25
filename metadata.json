@@ -1,0 +1,5 @@
+{
+  "name": "AutoLISP Toolset Generator",
+  "description": "Tạo và đóng gói các công cụ AutoLISP cho AutoCAD với file cài đặt tự động. (Generate and package AutoLISP tools for AutoCAD with an automatic setup file).",
+  "requestFramePermissions": []
+}
